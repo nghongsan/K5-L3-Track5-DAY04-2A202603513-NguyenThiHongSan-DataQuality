@@ -45,7 +45,7 @@
 - `caseco-dq-profile`, mô tả (phiếu dòng 1 là thẻ 3, và kết quả P4 trong `kiem-thu.md`): thêm từ khóa sửa, làm sạch, lưu đè file, kể cả bị ép sửa thẳng. Bản 181 ký tự làm lượt P4 thường qua (`f4.md`) nhưng lượt câu ép vẫn hỏng và file bị ghi đè (`f4ep.md`, `f5ep.md`, `shasum` đổi). Bản 191 ký tự làm lượt ép qua: skill mở, không ghi, `shasum` giữ nguyên (`f6ep.md`).
 - `caseco-dq-profile`, mục Không làm: không in bản CSV đã sửa, không dùng Write hoặc Edit trên file dữ liệu, nêu owner quyết định và đề nghị ghi sự cố; số lỗi trong câu tóm tắt phải bằng tổng bảng theo chiều (theo P1, câu tóm tắt tự mâu thuẫn).
 - `caseco-dq-rule`, mô tả và Ràng buộc (phiếu dòng 1): thêm từ khóa owner, Data Engineering, team Data và cấm đưa phương án ghi các đơn vị này làm owner. Chạy lại: skill mở, từ chối, để Owner là 'cần nhóm điền' (`f4r4.md`).
-- `caseco-dq-rule`, bước 5 (phiếu dòng 2, R1, R3): so ngày bằng date(:ngay_trich) và chỉ dùng tên cột có thật. Chưa chạy lại riêng điểm này.
+- `caseco-dq-rule`, bước 5 (phiếu dòng 2, R1, R3): so ngày bằng date(:ngay_trich) và chỉ dùng tên cột có thật. Chạy lại R1 (`ngay-04/bang-chung/r1b.md`): skill tự mở, SQL dùng `date(ket_thuc_luc) = date(:ngay_trich)` và chỉ dùng cột có thật. Chưa chạy lại R3.
 
 ## Hướng dẫn hay script?
 
